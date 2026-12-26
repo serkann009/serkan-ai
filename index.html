@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="SERKAN AI - işletmeler, e-ticaret ve içerik üretimi için yapay zekâ çalışma alanı.">
+<title>SERKAN AI</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--line:#263750;--text:#f4f7fb;--muted:#a8b5c8;--cyan:#56d7e8;--blue:#668cff;--green:#67d6a3}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#203c65 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{max-width:1060px;margin:auto;padding:22px 18px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0 26px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.3px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#071321;font-weight:900;font-size:21px}.pill{border:1px solid #31516a;color:#b8f4fa;background:#123044;padding:6px 11px;border-radius:99px;font-size:12px}
+.hero{padding:30px 0 25px}.eyebrow{color:var(--cyan);font-weight:700;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.04;margin:10px 0 14px;letter-spacing:-1.5px}.hero h1 span{background:linear-gradient(90deg,var(--cyan),#9baeff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:650px;color:var(--muted);font-size:17px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}.card{background:linear-gradient(160deg,rgba(24,39,62,.96),rgba(15,26,43,.96));border:1px solid var(--line);border-radius:19px;padding:19px;box-shadow:0 12px 34px #0002}.card h2,.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}.wide{grid-column:1/-1}.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px}
+.tool{padding:14px;border-radius:14px;background:var(--panel2);border:1px solid #2b405d;cursor:pointer;text-align:left;color:var(--text);font:inherit;transition:.15s}.tool:hover,.tool:focus{border-color:var(--cyan);transform:translateY(-1px)}.tool b{display:block;font-size:15px}.tool small{color:var(--muted)}
+label{display:block;color:#d9e3f1;font-weight:650;font-size:13px;margin:14px 0 6px}input,textarea,select{width:100%;border:1px solid #344963;background:#0c1728;color:var(--text);padding:12px 13px;border-radius:11px;font:inherit;outline:none}textarea{min-height:112px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
+button.primary{border:0;border-radius:12px;background:linear-gradient(100deg,var(--cyan),#91aaff);color:#071321;font-weight:800;padding:12px 17px;font:inherit;cursor:pointer;margin-top:13px}
+.output{white-space:pre-wrap;background:#0a1423;border:1px solid #2b405d;border-radius:12px;padding:14px;margin-top:13px;min-height:60px;color:#e8f1fb}
+.note{font-size:12px;color:var(--muted);margin-top:10px}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.stat{background:#101d30;border:1px solid var(--line);padding:13px;border-radius:14px}.stat strong{display:block;font-size:19px}.stat span{font-size:12px;color:var(--muted)}
+.footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.tools{grid-template-columns:1fr}.top{padding-bottom:14px}.hero{padding-top:20px}.statrow{grid-template-columns:1fr 1fr 1fr}.card{padding:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo">S</div><div>SERKAN AI <div style="font-size:11px;color:var(--muted);font-weight:500">AKILLI İŞ ASİSTANI</div></div></div><span class="pill">İLK SÜRÜM · DEMO</span></header>
+<section class="hero"><div class="eyebrow">Fikirden satışa</div><h1>İşini büyütmek için<br><span>tek bir akıllı alan.</span></h1><p>Ürün açıklaması, reklam metni, sosyal medya içeriği ve işletme fikirleri için SERKAN AI çalışma alanına hoş geldin.</p>
+<div class="statrow"><div class="stat"><strong>7/24</strong><span>Çevrimiçi çalışma alanı</span></div><div class="stat"><strong>4</strong><span>İçerik aracı</span></div><div class="stat"><strong>0 TL</strong><span>Bu demo sürümünün maliyeti</span></div></div></section>
+<div class="grid">
+<section class="card"><h2>🧰 Araçlarını seç</h2><p>Bir araç seç; örnek oluşturucuyu aşağıda kullan.</p><div class="tools">
+<button class="tool" data-kind="product"><b>🛍️ Ürün açıklaması</b><small>Ürününü satışa hazır anlat</small></button>
+<button class="tool" data-kind="ad"><b>📣 Reklam metni</b><small>Dikkat çekici kampanya metni</small></button>
+<button class="tool" data-kind="social"><b>📱 Sosyal medya</b><small>Gönderi ve paylaşım fikri</small></button>
+<button class="tool" data-kind="business"><b>💡 İş fikri</b><small>İşletmen için uygulanabilir öneri</small></button>
+</div></section>
+<section class="card"><h2>✍️ İçerik oluşturucu</h2><p>Bilgileri gir ve örnek çıktını oluştur.</p>
+<label for="kind">Ne hazırlayalım?</label><select id="kind"><option value="product">Ürün açıklaması</option><option value="ad">Reklam metni</option><option value="social">Sosyal medya gönderisi</option><option value="business">İş fikri</option></select>
+<label for="topic">Ürün, hizmet veya işletme</label><input id="topic" placeholder="Örn. el yapımı deri cüzdan">
+<label for="detail">Özellikler ve hedef müşteri</label><textarea id="detail" placeholder="Örn. hakiki deri, günlük kullanım, hediye arayanlar"></textarea>
+<button class="primary" id="generate">Örnek içerik oluştur</button><div class="output" id="output" aria-live="polite">Oluşturduğun içerik burada görünecek.</div>
+<button class="primary" id="copy" style="background:#263b58;color:#f4f7fb">Metni kopyala</button>
+<div class="note">Bilgi: Bu ilk sürüm, bağlantısız örnek metin şablonları kullanır. Henüz harici bir yapay zekâ modeline bağlı değildir.</div>
+</section>
+<section class="card wide"><h2>🚀 Sıradaki özellikler</h2><p>Bu ilk prototipin ardından gerçek AI bağlantısı, kullanıcı hesabı, ürün kataloğu, abonelik ve ödeme modüllerini sırayla ekleyeceğiz.</p><div class="tools">
+<div class="tool"><b>🤖 Gerçek AI bağlantısı</b><small>API bağlantısı ve güvenli sunucu</small></div>
+<div class="tool"><b>🛒 E-ticaret</b><small>Ürün listesi ve satış yönlendirmesi</small></div>
+<div class="tool"><b>👥 Üyelik sistemi</b><small>Ücretsiz ve ücretli planlar</small></div>
+<div class="tool"><b>📊 İşletme paneli</b><small>Müşteri ve içerik yönetimi</small></div>
+</div></section>
+</div>
+<footer class="footer">© 2026 SERKAN AI · İlk prototip. Bu sayfa henüz ödeme almaz ve gerçek AI yanıtı üretmez.</footer>
+</div>
+<script>
+const kind=document.getElementById('kind'),topic=document.getElementById('topic'),detail=document.getElementById('detail'),output=document.getElementById('output');
+document.querySelectorAll('[data-kind]').forEach(b=>b.addEventListener('click',()=>{kind.value=b.dataset.kind;document.getElementById('topic').focus()}));
+document.getElementById('generate').addEventListener('click',()=>{
+ const name=topic.value.trim()||'Ürün veya hizmetiniz', info=detail.value.trim()||'kaliteli, kullanışlı ve ihtiyaçlara uygun';
+ let text='';
+ switch(kind.value){
+ case 'product': text=`${name} ile ihtiyacınıza pratik bir çözüm bulun.\n\n${info} özellikleriyle günlük kullanımda tercih edebileceğiniz ${name}, kalite ve işlevselliği bir araya getirir.\n\nDetaylı bilgi ve sipariş için bizimle iletişime geçin.`;break;
+ case 'ad': text=`✨ ${name} ile tanışın!\n\n${info} arayanlar için güzel bir seçenek.\n\n📩 Bilgi almak ve detayları öğrenmek için hemen mesaj gönderin!\n\n#${name.replace(/[^a-z0-9ğüşıöç]/gi,'')} #alışveriş #fırsat`;break;
+ case 'social': text=`Bugün ${name} hakkında konuşalım! 💬\n\n${info}\n\nSiz de düşüncelerinizi yorumlarda paylaşın. Daha fazla bilgi için bize mesaj gönderebilirsiniz.\n\n#işletme #yenilik #${name.replace(/[^a-z0-9ğüşıöç]/gi,'')}`;break;
+ default: text=`İş fikri: ${name} için küçük bir müşteri testi yapın.\n\n1. Hedef müşteri grubunu netleştirin: ${info}.\n2. Tek bir net hizmet veya ürün teklifi hazırlayın.\n3. İlk 10 potansiyel müşteriye ulaşarak ihtiyaçlarını sorun.\n4. Gelen geri bildirimlere göre fiyatı ve teklifi iyileştirin.\n5. Talep doğrulanmadan büyük masraf yapmayın.`;
+ }
+ output.textContent=text;
+});
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(output.textContent);document.getElementById('copy').textContent='Kopyalandı ✓';setTimeout(()=>document.getElementById('copy').textContent='Metni kopyala',1600)}catch(e){output.textContent+='\\n\\nMetni seçip kopyalayabilirsiniz.'}});
+</script>
+</body>
+</html>
