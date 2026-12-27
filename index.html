@@ -8,7 +8,59 @@
 <title>SERKAN AI</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--line:#263750;--text:#f4f7fb;--muted:#a8b5c8;--cyan:#56d7e8;--blue:#668cff;--green:#67d6a3}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#203c65 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box} <div id="serkan-chat" style="max-width:600px;margin:30px auto;padding:20px;background:#111827;color:white;border-radius:16px;font-family:Arial">
+
+  <h2>🤖 SERKAN AI</h2>
+
+  <p>Gerçek yapay zekâ asistanın</p>
+
+  <div id="chat-result" style="min-height:100px;padding:12px;background:#1f2937;border-radius:10px;margin-bottom:12px">Merhaba! Sana nasıl yardımcı olabilirim?</div>
+
+  <input id="chat-message" placeholder="Sorunu buraya yaz..." style="width:95%;padding:12px;border-radius:8px;border:0">
+
+  <button onclick="askSerkanAI()" style="width:100%;padding:12px;margin-top:10px;background:#2563eb;color:white;border:0;border-radius:8px">Gönder</button>
+
+</div>
+
+<script>
+
+async function askSerkanAI() {
+
+  const input = document.getElementById("chat-message");
+
+  const result = document.getElementById("chat-result");
+
+  const message = input.value.trim();
+
+  if (!message) return;
+
+  result.textContent = "SERKAN AI düşünüyor...";
+
+  try {
+
+    const response = await fetch("https://serkan-ai-api.7r9y45bnd6.workers.dev", {
+
+      method: "POST",
+
+      headers: {"Content-Type": "application/json"},
+
+      body: JSON.stringify({message})
+
+    });
+
+    const data = await response.json();
+
+    result.textContent = data.answer || data.error || "Cevap alınamadı.";
+
+  } catch (error) {
+
+    result.textContent = "Bağlantı hatası. Lütfen tekrar dene.";
+
+  }
+
+}
+
+</script>body{margin:0;background:radial-gradient(ellipse at 85% -10%,#203c65 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .wrap{max-width:1060px;margin:auto;padding:22px 18px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0 26px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.3px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#071321;font-weight:900;font-size:21px}.pill{border:1px solid #31516a;color:#b8f4fa;background:#123044;padding:6px 11px;border-radius:99px;font-size:12px}
 .hero{padding:30px 0 25px}.eyebrow{color:var(--cyan);font-weight:700;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.04;margin:10px 0 14px;letter-spacing:-1.5px}.hero h1 span{background:linear-gradient(90deg,var(--cyan),#9baeff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:650px;color:var(--muted);font-size:17px;margin:0}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}.card{background:linear-gradient(160deg,rgba(24,39,62,.96),rgba(15,26,43,.96));border:1px solid var(--line);border-radius:19px;padding:19px;box-shadow:0 12px 34px #0002}.card h2,.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}.wide{grid-column:1/-1}.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px}
